@@ -1,0 +1,94 @@
+body{margin:0}
+a{color:#0E3A5C}a:hover{color:#1F6E9C}
+.fs-scroll{scrollbar-width:thin}
+@keyframes fsswim{from{transform:translateX(0)}to{transform:translateX(46px)}}
+.fs-idle{animation:fsswim 3.6s ease-in-out infinite alternate}
+@keyframes fsbite{0%,100%{transform:translateX(0) rotate(0)}25%{transform:translateX(-4px) rotate(-6deg)}75%{transform:translateX(3px) rotate(5deg)}}
+.fs-bite{animation:fsbite .45s ease-in-out infinite}
+.fs-caught{animation:none}
+.fs-card{transition:opacity .3s ease, transform .3s ease}
+.fs-reelpill{opacity:0;transform:scale(.5);pointer-events:none;transition:opacity .25s ease,transform .35s cubic-bezier(.3,1.6,.5,1)}
+.fs-pill-on{opacity:1;transform:none;pointer-events:auto}
+.fs-pill-on:hover{transform:translateY(-2px)}
+.fs-cta:hover{background:#F6CF6A}
+.fs-peek{transition:max-height .45s ease, opacity .35s ease}
+.fs-fishbtn:focus-visible,.fs-reel:focus-visible,.fs-reelpill:focus-visible,.fs-cta:focus-visible{outline:3px solid #F2C14E;outline-offset:4px;border-radius:12px}
+@keyframes fsbubble{0%{transform:translateY(0);opacity:0}15%{opacity:.7}100%{transform:translateY(-260px);opacity:0}}
+.fs-bubble{animation:fsbubble 5s linear infinite}
+@keyframes fsbob{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+.fs-bob{animation:fsbob 2.4s ease-in-out infinite}
+@keyframes fshint{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+.fs-hint{animation:fshint 1.4s ease-in-out infinite}
+@keyframes fsglide{0%,100%{transform:translate(0,0)}50%{transform:translate(18px,-8px)}}
+.fs-glide{animation:fsglide 7s ease-in-out infinite}
+@keyframes fssun{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+.fs-sunrays{animation:fssun 40s linear infinite;transform-origin:60px 60px}
+@keyframes fssway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.fs-sway{transform-box:fill-box;transform-origin:50% 100%;animation:fssway 4.5s ease-in-out infinite}
+@keyframes fsacrossR{from{transform:translateX(-180px)}to{transform:translateX(1460px)}}
+@keyframes fsacrossL{from{transform:translateX(1460px)}to{transform:translateX(-180px)}}
+.fs-goR{animation:fsacrossR 32s linear infinite}
+.fs-goL{animation:fsacrossL 40s linear infinite}
+@keyframes fsdrift{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.fs-drift{animation:fsdrift 2.6s ease-in-out infinite}
+.fs-lid{transform-box:fill-box;transform-origin:0% 100%;transition:transform .7s cubic-bezier(.3,1.5,.5,1)}
+.fs-lid-open{transform:rotate(-42deg)}
+.fs-glow{transition:opacity .6s ease .2s}
+@keyframes fsrays{0%,100%{opacity:.75}50%{opacity:1}}
+.fs-rays{animation:fsrays 2.4s ease-in-out infinite}
+@keyframes fscrab{0%,8%{transform:translateX(0)}46%,54%{transform:translateX(-140px)}92%,100%{transform:translateX(0)}}
+.fs-crab{animation:fscrab 12s ease-in-out infinite}
+@keyframes fsreturn{0%{transform:translateY(-260px) rotate(20deg) scale(.6);opacity:0}60%{opacity:1}100%{transform:none;opacity:1}}
+.fs-return{animation:fsreturn 1.3s cubic-bezier(.3,1.3,.5,1) both}
+.fs-release-subtle:hover{opacity:1!important}
+.fs-surface:hover{background:#E3F2F8}
+.fs-surface:focus-visible{outline:3px solid #F2C14E;outline-offset:3px}
+.fs-release-subtle:focus-visible{outline:3px solid #F2C14E;outline-offset:3px}
+.fs-release:focus-visible{outline:3px solid #F2C14E;outline-offset:3px}
+@media (prefers-reduced-motion: reduce){.fs-return{animation:none}}
+.fs-item{transform:translateY(130px) scale(.3);opacity:0;pointer-events:none;transition:transform .7s cubic-bezier(.3,1.5,.5,1),opacity .4s ease}
+.fs-item-on{transform:none;opacity:1;pointer-events:auto}
+.fs-item-on .fs-floaty{animation:fsdrift 2.8s ease-in-out infinite}
+.fs-item:hover .fs-floaty svg,.fs-item:focus-visible .fs-floaty svg{transform:scale(1.12) rotate(-4deg)}
+.fs-floaty svg{transition:transform .2s ease}
+.fs-item:focus-visible{outline:3px solid #F2C14E;outline-offset:4px;border-radius:12px}
+@keyframes fstwinkle{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.25)}}
+.fs-twinkle{transform-box:fill-box;transform-origin:center;animation:fstwinkle 1.6s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.fs-item-on .fs-floaty,.fs-twinkle{animation:none}}
+@keyframes fsreel{0%{transform:translate(0,0) rotate(0)}10%{transform:translate(-5px,8px) rotate(-14deg)}20%{transform:translate(5px,4px) rotate(12deg)}30%{transform:translate(-3px,6px) rotate(-8deg)}40%{transform:translate(0,0) rotate(0)}100%{transform:translate(0,-460px) rotate(-30deg) scale(.55);opacity:0}}
+.fs-reeling{animation:fsreel 1.5s cubic-bezier(.55,0,.7,1) forwards}
+.fs-gone{opacity:0;pointer-events:none}
+@keyframes fsburst{0%{transform:translateY(0) scale(.5);opacity:0}20%{opacity:.95}100%{transform:translateY(-110px) scale(1.2);opacity:0}}
+.fs-burst{animation:fsburst 1.1s ease-out infinite}
+@keyframes fspop{0%{transform:scale(0)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+.fs-pop{animation:fspop .45s ease-out both}
+@keyframes fstail{0%{transform:translateY(14px);opacity:0}100%{transform:none;opacity:1}}
+.fs-tail{transition:opacity .4s ease}
+@media (prefers-reduced-motion: reduce){.fs-reeling{animation:none;opacity:0}.fs-burst,.fs-pop{animation:none}}
+@keyframes fsroute{0%{left:22%;transform:scaleX(-1)}45%{left:76%;transform:scaleX(-1)}50%{left:76%;transform:scaleX(1)}95%{left:22%;transform:scaleX(1)}100%{left:22%;transform:scaleX(-1)}}
+.fs-route{transform-origin:45px 20px;animation:fsroute 22s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.fs-route{animation:none}}
+@keyframes fscloud{0%,100%{transform:translateX(-30px)}50%{transform:translateX(30px)}}
+.fs-cloud1{animation:fscloud 22s ease-in-out infinite}
+.fs-cloud2{animation:fscloud 16s ease-in-out infinite reverse}
+@keyframes fspuff{from{transform:translateX(-260px)}to{transform:translateX(1500px)}}
+.fs-puff{animation:fspuff 90s linear infinite}
+@media (prefers-reduced-motion: reduce){.fs-cloud1,.fs-cloud2,.fs-puff{animation:none}}
+@keyframes fscrabstep{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-2px) rotate(-1.5deg)}75%{transform:translateY(-2px) rotate(1.5deg)}}
+.fs-crabstep{transform-box:fill-box;transform-origin:50% 100%;animation:fscrabstep .5s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.fs-crab,.fs-crabstep{animation:none}}
+@keyframes fsworm{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+.fs-worm{transform-box:view-box;transform-origin:14px 8px;animation:fsworm 1.2s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.fs-worm{animation:none}}
+@keyframes fsgullturn{0%,36%{transform:scaleX(1)}40%,66%{transform:scaleX(-1)}70%,100%{transform:scaleX(1)}}
+.fs-gullhead{transform-box:view-box;transform-origin:60px 25px;animation:fsgullturn 7s ease-in-out infinite}
+@keyframes fscaw{0%,78%,100%{transform:rotate(0)}81%,85%{transform:rotate(24deg)}83%{transform:rotate(10deg)}88%,92%{transform:rotate(24deg)}95%{transform:rotate(0)}}
+.fs-beak{transform-box:view-box;transform-origin:46px 29px;animation:fscaw 7s ease-in-out infinite}
+@keyframes fskelp{0%,100%{transform:rotate(-.9deg)}50%{transform:rotate(.9deg)}}
+.fs-kelp{transform-box:fill-box;transform-origin:50% 100%;animation:fskelp 9s ease-in-out infinite}
+@keyframes fsleaf{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+.fs-leaf{transform-box:fill-box;animation:fsleaf 3.5s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.fs-gullhead,.fs-beak,.fs-kelp,.fs-leaf{animation:none}}
+@media (prefers-reduced-motion: reduce){.fs-sway,.fs-goR,.fs-goL,.fs-drift,.fs-sunrays,.fs-glide{animation:none}}
+@media (prefers-reduced-motion: reduce){.fs-idle,.fs-bite,.fs-bubble,.fs-bob,.fs-hint{animation:none}}
+html,body{height:100%;overflow:hidden}
